@@ -187,7 +187,7 @@ int main(int argc, char **argv) {
             system((std::string("rm ") + implLoc + "input.txt").c_str());
             system((std::string("rm ") + implLoc + "output.txt").c_str());
 
-            std::cout << "partial score after " << testInput << ": " << "Total: " << scor << "/120, time left till timeout: " << maxTimeLeft << '\n' << std::flush;
+            std::cout << "partial score after " << testInput << ": " << scor << "/120, time left till timeout: " << maxTimeLeft << '\n' << std::flush;
         }
     }
 
