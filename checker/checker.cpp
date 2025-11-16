@@ -1,7 +1,7 @@
 #include "checker_utils.h"
 
 const int TIME_LIMIT_SECONDS = 120;
-const int MAX_TIME_LIMIT_SECONDS = 600;
+const int MAX_TIME_LIMIT_SECONDS = 540;
 
 const int MAX_PART_WITNESS_LENGTH = 10'000;
 
