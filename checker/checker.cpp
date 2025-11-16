@@ -150,8 +150,6 @@ int main(int argc, char **argv) {
             ///copiez inputul testului in input.txt.
             system((std::string("cp ") + testInput + " " + implLoc + "input.txt").c_str());
 
-            std::cout << "running test " << testInput << ":\n";
-
             ///rulez codul participantului.
             int timeLimitParticipant = std::max(1, std::min(TIME_LIMIT_SECONDS, (int)maxTimeLeft));
 
@@ -166,11 +164,9 @@ int main(int argc, char **argv) {
             if (retVal == 124) {
                 std::cout << "(" << testInput << ") time limit of " << TIME_LIMIT_SECONDS << " s exceeded.\n";
             } else if (retVal != 0) {
-                std::cout << "(" << testInput << ") participant's process ended unexpectedly with retVal = " << retVal << '\n';
-                std::cout << "(" << testInput << ") process ran for: " << timePassed << " s.\n";
+                std::cout << "(" << testInput << ") participant's process ended unexpectedly with retVal = " << retVal << ". ";
+                std::cout << "process ran for: " << timePassed << " s.\n";
             } else {
-                std::cout << "(" << testInput << ") process ran for: " << timePassed << " s.\n";
-
                 std::ifstream fin(testInput);
                 std::ifstream fout(testOutput);
                 std::ifstream participant(implLoc + "output.txt");
@@ -182,7 +178,8 @@ int main(int argc, char **argv) {
                     testScore = scorNow;
                 }
 
-                std::cout << "(" << testInput << ") current test score: " << testScore << '\n';
+                std::cout << "(" << testInput << ") process ran for: " << timePassed << " s. ";
+                std::cout << "current test score: " << testScore << '\n';
                 scor += testScore;
             }
 
@@ -190,8 +187,7 @@ int main(int argc, char **argv) {
             system((std::string("rm ") + implLoc + "input.txt").c_str());
             system((std::string("rm ") + implLoc + "output.txt").c_str());
 
-            std::cout << "partial score after " << testInput << ": " << "Total: " << scor << "/120\n";
-            std::cout << "time left till timeout: " << maxTimeLeft << '\n' << std::flush;
+            std::cout << "partial score after " << testInput << ": " << "Total: " << scor << "/120, time left till timeout: " << maxTimeLeft << '\n' << std::flush;
         }
     }
 
