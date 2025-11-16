@@ -1,0 +1,7 @@
+MEMBERSHIP
+ab
+NIL
+3
+bbababbaa
+babaaa
+aaaaaaaaaaaaa

@@ -1,0 +1,11 @@
+MEMBERSHIP
+ab
+(CAT (COMP NIL) a (COMP NIL))
+7
+b
+a
+bbababbb
+bbbbb
+abb
+bba
+abababa

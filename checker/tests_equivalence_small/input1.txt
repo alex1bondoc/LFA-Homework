@@ -1,0 +1,4 @@
+EQUIVALENCE
+ab
+a
+a

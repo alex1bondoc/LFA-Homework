@@ -1,0 +1,10 @@
+MEMBERSHIP
+abc
+(UNION a abc b)
+6
+a
+b
+c
+aa
+ba
+abc

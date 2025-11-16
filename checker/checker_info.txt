@@ -1,0 +1,52 @@
+#fisier input test, fisier output test cached (posibil sa nu putem determina direct din cached output pt echivalenta si sa rulam interpretorul nostru), punctaj.
+./tests_membership_small/input1.txt ./cached_outputs_membership_small/output1.txt 2
+./tests_membership_small/input2.txt ./cached_outputs_membership_small/output2.txt 2
+./tests_membership_small/input3.txt ./cached_outputs_membership_small/output3.txt 2
+./tests_membership_small/input4.txt ./cached_outputs_membership_small/output4.txt 2
+./tests_membership_small/input5.txt ./cached_outputs_membership_small/output5.txt 2
+./tests_membership_small/input6.txt ./cached_outputs_membership_small/output6.txt 2
+./tests_membership_small/input7.txt ./cached_outputs_membership_small/output7.txt 3
+./tests_membership_small/input8.txt ./cached_outputs_membership_small/output8.txt 3
+./tests_membership_small/input9.txt ./cached_outputs_membership_small/output9.txt 3
+./tests_membership_small/input10.txt ./cached_outputs_membership_small/output10.txt 3
+./tests_membership_small/input11.txt ./cached_outputs_membership_small/output11.txt 3
+./tests_membership_small/input12.txt ./cached_outputs_membership_small/output12.txt 3
+#----
+./tests_equivalence_small/input1.txt ./cached_outputs_equivalence_small/output1.txt 1
+./tests_equivalence_small/input2.txt ./cached_outputs_equivalence_small/output2.txt 2
+./tests_equivalence_small/input3.txt ./cached_outputs_equivalence_small/output3.txt 1
+./tests_equivalence_small/input4.txt ./cached_outputs_equivalence_small/output4.txt 2
+./tests_equivalence_small/input5.txt ./cached_outputs_equivalence_small/output5.txt 1
+./tests_equivalence_small/input6.txt ./cached_outputs_equivalence_small/output6.txt 2
+./tests_equivalence_small/input7.txt ./cached_outputs_equivalence_small/output7.txt 3
+./tests_equivalence_small/input8.txt ./cached_outputs_equivalence_small/output8.txt 3
+./tests_equivalence_small/input9.txt ./cached_outputs_equivalence_small/output9.txt 1
+./tests_equivalence_small/input10.txt ./cached_outputs_equivalence_small/output10.txt 2
+./tests_equivalence_small/input11.txt ./cached_outputs_equivalence_small/output11.txt 3
+./tests_equivalence_small/input12.txt ./cached_outputs_equivalence_small/output12.txt 3
+./tests_equivalence_small/input13.txt ./cached_outputs_equivalence_small/output13.txt 3
+./tests_equivalence_small/input14.txt ./cached_outputs_equivalence_small/output14.txt 3
+#----
+./tests_membership_big/input2.txt ./cached_outputs_membership_big/output2.txt 3
+./tests_membership_big/input3.txt ./cached_outputs_membership_big/output3.txt 4
+./tests_membership_big/input4.txt ./cached_outputs_membership_big/output4.txt 3
+./tests_membership_big/input11.txt ./cached_outputs_membership_big/output11.txt 4
+./tests_membership_big/input13.txt ./cached_outputs_membership_big/output13.txt 3
+./tests_membership_big/input18.txt ./cached_outputs_membership_big/output18.txt 3
+./tests_membership_big/input22.txt ./cached_outputs_membership_big/output22.txt 4
+./tests_membership_big/input29.txt ./cached_outputs_membership_big/output29.txt 3
+./tests_membership_big/input30.txt ./cached_outputs_membership_big/output30.txt 3
+#----
+./tests_equivalence_big/input2.txt ./cached_outputs_equivalence_big/output2.txt 3
+./tests_equivalence_big/input3.txt ./cached_outputs_equivalence_big/output3.txt 2
+./tests_equivalence_big/input4.txt ./cached_outputs_equivalence_big/output4.txt 2
+./tests_equivalence_big/input10.txt ./cached_outputs_equivalence_big/output10.txt 2
+./tests_equivalence_big/input11.txt ./cached_outputs_equivalence_big/output11.txt 2
+./tests_equivalence_big/input15.txt ./cached_outputs_equivalence_big/output15.txt 2
+./tests_equivalence_big/input19.txt ./cached_outputs_equivalence_big/output19.txt 2
+./tests_equivalence_big/input20.txt ./cached_outputs_equivalence_big/output20.txt 2
+./tests_equivalence_big/input23.txt ./cached_outputs_equivalence_big/output23.txt 1
+./tests_equivalence_big/input27.txt ./cached_outputs_equivalence_big/output27.txt 1
+./tests_equivalence_big/input28.txt ./cached_outputs_equivalence_big/output28.txt 1
+./tests_equivalence_big/input31.txt ./cached_outputs_equivalence_big/output31.txt 5
+./tests_equivalence_big/input32.txt ./cached_outputs_equivalence_big/output32.txt 5

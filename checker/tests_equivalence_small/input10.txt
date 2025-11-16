@@ -1,0 +1,4 @@
+EQUIVALENCE
+ab
+(UNION ab abab ababab)
+(CAT ab (UNION (COMP (UNION (CAT a (COMP NIL)) (CAT b (COMP NIL)))) ab) (UNION (COMP (UNION (CAT a (COMP NIL)) (CAT b (COMP NIL)))) ab))

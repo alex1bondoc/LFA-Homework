@@ -1,0 +1,9 @@
+MEMBERSHIP
+a
+(COMP (CAT a (COMP NIL)))
+5
+
+a
+aa
+aaa
+aaaa

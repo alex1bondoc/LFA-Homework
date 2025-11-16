@@ -1,0 +1,11 @@
+MEMBERSHIP
+ab
+(COMP (UNION (CAT b (COMP NIL)) (CAT (COMP NIL) a) (CAT (COMP NIL) aa (COMP NIL)) (CAT (COMP NIL) bb (COMP NIL))))
+7
+abababab
+baba
+ababa
+aaa
+abab
+bbbbb
+ab

@@ -1,0 +1,10 @@
+MEMBERSHIP
+abc
+(UNION (CAT a (COMP NIL)) (CAT b (COMP NIL)))
+6
+a
+b
+c
+aa
+ba
+cab

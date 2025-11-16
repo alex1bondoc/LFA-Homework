@@ -1,0 +1,4 @@
+NO
+bbaaabaaaba
+YES NO
+

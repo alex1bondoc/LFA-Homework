@@ -1,0 +1,9 @@
+MEMBERSHIP
+ab
+(CAT b (COMP NIL))
+5
+b
+a
+aa
+bb
+bab

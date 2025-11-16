@@ -1,0 +1,4 @@
+EQUIVALENCE
+a
+aa
+(CAT a (COMP (CAT a (COMP NIL))) a)

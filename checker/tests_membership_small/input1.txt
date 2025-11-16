@@ -1,0 +1,7 @@
+MEMBERSHIP
+ab
+ba
+3
+a
+ba
+aaa
